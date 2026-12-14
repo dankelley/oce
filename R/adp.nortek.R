@@ -24,7 +24,6 @@ testNewSerialNumberDecoder <- TRUE # see email exchange with CR dated 2023-10-05
 #    but the docs suggest the fifth bit (page 31)
 
 
-
 #' Decode a Nortek Header
 #'
 #' Decode data in a Nortek ADV or ADP header.
@@ -70,10 +69,11 @@ testNewSerialNumberDecoder <- TRUE # see email exchange with CR dated 2023-10-05
 #' "Classic Integrators Guide: Aquadopp | Aquadopp DW | Aquadopp Profiler | HQ Aquadopp Profiler | Vector | AWAC."
 #' Nortek AS, 2022.
 decodeHeaderNortek <- function(
-    buf,
-    type = c("aquadoppHR", "aquadoppProfiler", "aquadopp", "aquadoppPlusMagnetometer", "vector"),
-    debug = getOption("oceDebug"),
-    ...) {
+  buf,
+  type = c("aquadoppHR", "aquadoppProfiler", "aquadopp", "aquadoppPlusMagnetometer", "vector"),
+  debug = getOption("oceDebug"),
+  ...
+) {
     type <- match.arg(type)
     oceDebug(debug, "decodeHeaderNortek(buf, type=\"", type, "\", ...) START\n", sep = "", unindent = 1)
     oceDebug(debug, "buf starts:", buf[1:20], "\n")
@@ -485,22 +485,23 @@ decodeHeaderNortek <- function(
 #' @family things related to adp data
 #' @family functions that read adp data
 read.aquadopp <- function(
-    file,
-    from = 1,
-    to,
-    by = 1,
-    tz = getOption("oceTz"),
-    longitude = NA,
-    latitude = NA,
-    type = "aquadopp",
-    orientation,
-    distance,
-    monitor = FALSE,
-    despike = FALSE,
-    encoding = NA,
-    processingLog,
-    debug = getOption("oceDebug"),
-    ...) {
+  file,
+  from = 1,
+  to,
+  by = 1,
+  tz = getOption("oceTz"),
+  longitude = NA,
+  latitude = NA,
+  type = "aquadopp",
+  orientation,
+  distance,
+  monitor = FALSE,
+  despike = FALSE,
+  encoding = NA,
+  processingLog,
+  debug = getOption("oceDebug"),
+  ...
+) {
     if (missing(file)) {
         stop("must supply 'file'")
     }
@@ -572,21 +573,22 @@ read.aquadopp <- function(
 #' @family things related to adp data
 #' @family functions that read adp data
 read.aquadoppHR <- function(
-    file,
-    from = 1,
-    to,
-    by = 1,
-    tz = getOption("oceTz"),
-    longitude = NA,
-    latitude = NA,
-    orientation = orientation,
-    distance,
-    monitor = FALSE,
-    despike = FALSE,
-    encoding = NA,
-    processingLog,
-    debug = getOption("oceDebug"),
-    ...) {
+  file,
+  from = 1,
+  to,
+  by = 1,
+  tz = getOption("oceTz"),
+  longitude = NA,
+  latitude = NA,
+  orientation = orientation,
+  distance,
+  monitor = FALSE,
+  despike = FALSE,
+  encoding = NA,
+  processingLog,
+  debug = getOption("oceDebug"),
+  ...
+) {
     if (missing(file)) {
         stop("must supply 'file'")
     }
@@ -659,21 +661,22 @@ read.aquadoppHR <- function(
 #' @family things related to adp data
 #' @family functions that read adp data
 read.aquadoppProfiler <- function(
-    file,
-    from = 1,
-    to,
-    by = 1,
-    tz = getOption("oceTz"),
-    longitude = NA,
-    latitude = NA,
-    orientation,
-    distance,
-    monitor = FALSE,
-    despike = FALSE,
-    encoding = NA,
-    processingLog,
-    debug = getOption("oceDebug"),
-    ...) {
+  file,
+  from = 1,
+  to,
+  by = 1,
+  tz = getOption("oceTz"),
+  longitude = NA,
+  latitude = NA,
+  orientation,
+  distance,
+  monitor = FALSE,
+  despike = FALSE,
+  encoding = NA,
+  processingLog,
+  debug = getOption("oceDebug"),
+  ...
+) {
     if (missing(file)) {
         stop("must supply 'file'")
     }
@@ -739,14 +742,15 @@ read.aquadoppProfiler <- function(
 #' @family things related to adp data
 #' @family functions that read adp data
 read.adp.nortek <- function(
-    file, from = 1, to, by = 1, tz = getOption("oceTz"),
-    longitude = NA, latitude = NA,
-    type = NULL,
-    orientation, distance,
-    encoding = NA,
-    monitor = FALSE, despike = FALSE, processingLog,
-    debug = getOption("oceDebug"),
-    ...) {
+  file, from = 1, to, by = 1, tz = getOption("oceTz"),
+  longitude = NA, latitude = NA,
+  type = NULL,
+  orientation, distance,
+  encoding = NA,
+  monitor = FALSE, despike = FALSE, processingLog,
+  debug = getOption("oceDebug"),
+  ...
+) {
     oceDebug(debug, "read.adp.nortek(...) START\n", sep = "", unindent = 1)
     if (missing(file)) {
         stop("must supply 'file'")
