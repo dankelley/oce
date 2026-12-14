@@ -651,9 +651,9 @@ setMethod(
 #' slot, so for example `x[["temperature"]]` will retrieve that
 #' item. By contrast, `x[["sigmaTheta"]]` is taken to be a
 #' request to compute \eqn{\sigma_\theta}{sigma[theta]}, and so
-#' it yields a call to [swTheta]`(x)` even if
+#' it yields a call to [swSigmaTheta]`(x)` even if
 #' the `data` slot of `x` might happen to contain an item
-#' named `theta`. This can be confusing at first, but it tends
+#' named `sigmaTheta`. This can be confusing at first, but it tends
 #' to lead to fewer surprises in everyday work, for otherwise the
 #' user would be forced to check the contents of any `ctd`
 #' object under analysis, to determine whether that item will be looked
@@ -3406,14 +3406,14 @@ setMethod(
             }
             res <- x
             indices <- dots[["indices"]]
-            nindices <- length(indices)
+            n <- length(x[["temperature"]])
             for (i in seq_along(x@data)) {
-                if (length(x@data[[i]]) == nindices) {
+                if (length(x@data[[i]]) == n) {
                     res@data[[i]] <- x@data[[i]][indices]
                 }
             }
             for (i in seq_along(x@metadata$flags)) {
-                if (length(x@metadata$flags[[i]]) == nindices) {
+                if (length(x@metadata$flags[[i]]) == n) {
                     res@metadata$flags[[i]] <- x@metadata$flags[[i]][indices]
                 }
             }
