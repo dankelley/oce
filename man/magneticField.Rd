@@ -109,15 +109,15 @@ Geologists Don't Know Why.} Nature 565 (January 9, 2019): 143.
 \doi{10.1038/d41586-019-00007-1}
 \item Alken, P., E. Thébault, C. D. Beggan, H. Amit, J. Aubert, J. Baerenzung,
 T. N. Bondar, et al.
-\dquote{International Geomagnetic Reference Field: The Thirteenth Generation.}
+\dQuote{International Geomagnetic Reference Field: The Thirteenth Generation.}
 Earth, Planets and Space 73, no. 1 (December 2021): 49.
 \doi{10.1186/s40623-020-01288-x}.
 \item Chulliat, Arnaud, Manoj nair, Li-Yin Young, et al.
-\dquote{The US/UK World Magnetic Model for 2025-2030.}
+\dQuote{The US/UK World Magnetic Model for 2025-2030.}
 NOAA National Centers for Environmental Information, 2025.
 \doi{10.25923/PRBC-S316}.
 \item Beggan, C. D., C. Kloss, P. Amblard, et al.
-\dquote{International Geomagnetic Reference Field: The Fourteenth Generation.}
+\dQuote{International Geomagnetic Reference Field: The Fourteenth Generation.}
 Earth, Planets and Space 78, no. 1 (2026): 127.
 \doi{10.1186/s40623-025-02360-0}.
 }
