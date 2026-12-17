@@ -14,6 +14,9 @@
 #' application time interval is from years 1900 to 2030, inclusive, but that
 #' only dates from 1945 to 2020 are to be considered definitive.
 #'
+#' As of 2026-12-17, generation 14 is the most recent version; see
+#' Beggan et al. (2026) for more information.
+#'
 #' @param longitude longitude in degrees east (negative for degrees west), as a
 #' number, a vector, or a matrix.
 #'
@@ -38,11 +41,12 @@
 #' limitation'' (email from SM to DK dated June 5, 2015).  This version was
 #' updated subsequent to that date; see \dQuote{Historical Notes}.
 #'
-## @section Historical Notes:
-## For about a decade, `magneticField` used the version 12 formulae provided
-## by IAGA, but the code was updated on March 3, 2020, to version 13.  Example
-## 3 shows that the differences in declination are typically under 2 degrees
-## (with 95 percent of the data lying between -1.7 and 0.7 degrees).
+#' @section Historical Notes:
+#' For about a decade, `magneticField` used the version 12 formulae provided
+#' by IAGA, but the code was updated on March 3, 2020, to version 13.  Example
+#' 3 shows that the differences in declination are typically under 2 degrees
+#' (with 95 percent of the data lying between -1.7 and 0.7 degrees). Version
+#' 14 was added in January 2025.
 #'
 #' @references
 #'
@@ -58,13 +62,20 @@
 #'    \doi{10.1038/d41586-019-00007-1}
 #'
 #' 3. Alken, P., E. Thébault, C. D. Beggan, H. Amit, J. Aubert, J. Baerenzung,
-#'    T. N. Bondar, et al. "International Geomagnetic Reference Field: The
-#'    Thirteenth Generation." Earth, Planets and Space 73, no. 1 (December
-#'    2021): 49. \doi{10.1186/s40623-020-01288-x}.
+#'    T. N. Bondar, et al.
+#'    \dquote{International Geomagnetic Reference Field: The Thirteenth Generation.}
+#'    Earth, Planets and Space 73, no. 1 (December 2021): 49.
+#'    \doi{10.1186/s40623-020-01288-x}.
 #'
-#' 4. Chulliat, Arnaud, Manoj nair, Li-Yin Young, et al. The US/UK World
-#'    Magnetic Model for 2025-2030. NOAA National Centers for Environmental
-#'    Information, 2025. \doi{10.25923/PRBC-S316}.
+#' 4. Chulliat, Arnaud, Manoj nair, Li-Yin Young, et al.
+#'    \dquote{The US/UK World Magnetic Model for 2025-2030.}
+#'    NOAA National Centers for Environmental Information, 2025.
+#'    \doi{10.25923/PRBC-S316}.
+#'
+#' 5. Beggan, C. D., C. Kloss, P. Amblard, et al.
+#'    \dquote{International Geomagnetic Reference Field: The Fourteenth Generation.}
+#'    Earth, Planets and Space 78, no. 1 (2026): 127.
+#'    \doi{10.1186/s40623-025-02360-0}.
 #'
 #' @examples
 #' library(oce)
